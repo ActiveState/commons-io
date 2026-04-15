@@ -1,0 +1,4 @@
+# Force binary treatment for EOL-sensitive test data files
+src/test/resources/org/apache/commons/io/FileUtilsTestDataCR.dat    binary
+src/test/resources/org/apache/commons/io/FileUtilsTestDataCRLF.dat  binary
+src/test/resources/org/apache/commons/io/FileUtilsTestDataLF.dat    binary
